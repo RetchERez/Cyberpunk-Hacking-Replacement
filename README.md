@@ -6,6 +6,12 @@ Replaces Breach Protocol in Cyberpunk 2077 with the Hack The Corps minigame
 
 **[Download v1.7](https://github.com/RetchERez/Cyberpunk-Hacking-Replacement/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/cyberpunk2077/mods/37139) · [Legal notice](LEGAL.md)
 
+![Hacking Replacement screenshot 1](images/screenshot-1.jpg)
+
+![Hacking Replacement screenshot 2](images/screenshot-2.jpg)
+
+![Hacking Replacement screenshot 3](images/screenshot-3.jpg)
+
 You need your own copy of Cyberpunk 2077. The game is not included.
 
 ---
